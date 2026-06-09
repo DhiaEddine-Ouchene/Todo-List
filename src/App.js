@@ -1,24 +1,28 @@
-import logo from './logo.svg';
 import './App.css';
+import TodoPage from './components/TodoPage';
+import { createTheme , ThemeProvider } from '@mui/material/styles';
+import {pink , indigo , grey} from '@mui/material/colors'
+let theme = createTheme({
+  palette:{
+    primary:{
+      main:pink[900]
+    },
+    secondary:{
+      main:indigo[900]
+    } 
+     },
+     typography:{
+      fontFamily:['SpaceGrotesk']
+     }
+})
 
 function App() {
   return (
+    <ThemeProvider theme={theme}>
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+     <TodoPage></TodoPage>
     </div>
+    </ThemeProvider>
   );
 }
 

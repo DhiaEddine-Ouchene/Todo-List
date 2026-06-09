@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  font-family: "inter" , sans-serif;
 }
 
 .App-logo {
@@ -35,4 +36,56 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+#root{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.todo-box{
+  background-color: rgb(16, 16, 124);
+  display: flex;
+  font-size: 1.5em;
+  align-items: center;
+  padding: .5em;
+  width: 90%;
+  justify-content: space-between;
+  color: white;
+  transition: all .26s ease;
+  padding: 20px 1em ;
+  border-radius: .5em;
+}
+
+.icon{
+  transition: all .3s ease !important ;
+}
+
+.icon:hover{
+  background-color: #c5c5c5 !important;
+  box-shadow: 0 7px 7px rgba(0,0,0, .3) !important;
+}
+
+.todo-box:hover{
+  padding: 30px 1em;
+    box-shadow: 0 7px 7px rgba(0,0,0, .3) !important;
+
+}
+
+@font-face {
+  font-family: SpaceGrotesk;
+  src: url("../public/fonts/SpaceGrotesk-SemiBold.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: SpaceGrotesk;
+  src: url("../public/fonts/SpaceGrotesk-Bold.ttf");
+  font-weight: 800;
+}
+@font-face {
+  font-family: SpaceGrotesk;
+  src: url("../public/fonts/SpaceGrotesk-Medium.ttf");
+  font-weight: 500;
 }
