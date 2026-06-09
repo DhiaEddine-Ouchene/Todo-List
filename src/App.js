@@ -1,7 +1,7 @@
 import './App.css';
 import TodoPage from './components/TodoPage';
 import { createTheme , ThemeProvider } from '@mui/material/styles';
-import {pink , indigo , grey} from '@mui/material/colors'
+import {pink , indigo} from '@mui/material/colors'
 let theme = createTheme({
   palette:{
     primary:{
